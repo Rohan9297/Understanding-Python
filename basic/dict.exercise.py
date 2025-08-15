@@ -1,0 +1,23 @@
+student_data=[{
+    "name":"rohan",
+    "roll_no":213,
+    "age":20,
+    "batch":"c1"
+},
+{
+     "name":"devraj",
+    "roll_no":235,
+    "age":20,
+    "batch":"c2"
+}
+]
+print(student_data)
+def add_new_student(name,roll_no,age,batch):
+    empty_dictionary={}
+    empty_dictionary["name"]=name
+    empty_dictionary["roll_no"]=roll_no
+    empty_dictionary["age"]=age
+    empty_dictionary["batch"]=batch
+    student_data.append(empty_dictionary)   
+add_new_student(name="prathmesh",roll_no="252",age="20",batch="c1")    
+print(student_data)
